@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Primos y Búsqueda Binaria</title>
+  <!--CSS-->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Generar Series</h2>
+
+    <label for="limite">¿Cuántos números primos deseas generar?:</label>
+    <input type="number" id="limite" value="90">
+
+    <label for="parrafo">Párrafo:</label>
+    <textarea id="parrafo" readonly>
+El sol se asoma tras la montaña,
+una luz nueva pinta el camino.
+La vida florece con fe temprana,
+aunque el sendero parezca destino.
+El río murmura versos de calma,
+las aves cantan en libre armonía.
+Que nunca se apague la llama del alma,
+ni se pierda la fuerza en cada día.
+Porque aun en la sombra se halla el consuelo,
+y en cada caída renace el anhelo.
+    </textarea>
+
+    <label for="palabra">Palabra a buscar:</label>
+    <input type="text" id="palabra" value="alma">
+
+    <button id="generar">Generar</button>
+
+    <h3>Resultados:</h3>
+    <pre id="salida"></pre>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
